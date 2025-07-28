@@ -1,7 +1,7 @@
 # **<div align="center">Hi 👋, I'm Irene</div>**
 ## **<div align="center">Data Scientist</div>**
 
-Hi there! I’m a Data Scientist with a strong background in **Machine Learning**, **Deep Learning**, **statistical modeling**, and **data-driven decision-making**>, especially in interdisciplinary projects at the intersection of environmental science, biology, and technology, but I am open to new field, like finances or e-commerce. **I am alway looking new challenges!**
+Hi there! I’m a Data Scientist with a strong background in **Machine Learning**, **Deep Learning**, **statistical modeling**, and **data-driven decision-making**, especially in interdisciplinary projects at the intersection of environmental science, biology, and technology, but I am open to new field, like finances or e-commerce. **I am always looking new challenges!**
 
 My work focuses on building **end-to-end data solutions** — from exploratory data analysis and feature engineering to deploying predictive models and visualizing insights. I **>enjoy collaborating with cross-functional teams** and turning complex datasets into **actionable knowledge**. 
 
@@ -9,7 +9,7 @@ I'm most comfortable working with **Python**, **R**, **SQL**>, and tools like **
 
 If you want more information, here is my [LinkedIn Profile](https://www.linkedin.com/in/irenemartin-rodriguez/), my [ResearhGate Profile](https://www.researchgate.net/profile/Irene-Martin-Rodriguez) and my [Tableau profile](https://public.tableau.com/app/profile/irene.mart.n.rodr.guez/vizzes).
 
-Let’s connect — I’m always open to new ideas, challenges, and meaningful collaborations! You can contact me through my Linkedin profile or by email at **martinrod.irene@gmail.com**
+Let’s connect — I’m always open to new ideas, challenges, and meaningful collaborations! You can contact me through my LinkedIn profile or by email at **martinrod.irene@gmail.com**
 
 ### **The most relevant projects**
 
