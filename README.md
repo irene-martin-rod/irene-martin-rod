@@ -30,6 +30,7 @@ Let’s connect — I’m always open to new ideas, challenges, and meaningful c
 ### **Other projects**
 
 - [CryptoTrendPredictor: Predicting temporal tendencies of cryptocurrencies using ML](https://github.com/irene-martin-rod/CryptoTrendPredictor)
+- [VectorMind: An Open-Source Scientific Information Retrieval Engine](https://github.com/irene-martin-rod/VectorMind)
 
 ### **More information**
 - Learning GenAI
